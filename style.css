@@ -1,0 +1,117 @@
+:root {
+    --navy: #0f172a;
+    --slate: #334155;
+    --accent: #3b82f6;
+    --light: #f8fafc;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    background-color: var(--light);
+    color: var(--navy);
+    margin: 0;
+}
+
+.container { width: 85%; max-width: 1100px; margin: auto; }
+
+nav {
+    background: var(--navy);
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+}
+
+header {
+    background: var(--navy);
+    color: white;
+    padding: 80px 0;
+    border-bottom: 4px solid var(--accent);
+}
+
+h1, h2, h3 { font-family: 'Roboto Mono', monospace; text-transform: uppercase; }
+
+.card { background: white; padding: 2rem; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 2rem; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+.tech-card {
+    background: #fff;
+    border-top: 4px solid var(--accent);
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.reflection-quote {
+    border-left: 5px solid var(--accent);
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    background: #e2e8f0;
+    margin: 2rem 0;
+}
+
+footer { text-align: center; padding: 2rem; background: var(--navy); color: #94a3b8; margin-top: 4rem; }
+
+.table-container {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    background-color: #fff;
+    text-align: left;
+}
+
+
+thead {
+    background-color: var(--navy);
+    color: #fff;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+tbody tr:nth-of-type(even) {
+    background-color: #f8fafc;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9; 
+}
+
+
+td:first-child {
+    font-family: 'Roboto Mono', monospace;
+    color: var(--slate);
+    font-weight: 700;
+}
+
+.mt-2 { margin-top: 1.5rem; }
+
+.citation-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.citation-list li {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+    text-indent: -1.5rem; /* Hanging indent for APA style */
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 2rem 0;
+}

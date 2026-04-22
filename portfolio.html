@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Michael Torres | DeepFleet Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <span class="nav-brand">COP 4910: DeepFleet Portfolio</span>
+        <div class="nav-links">
+            <a href="#overview">Introduction</a>
+            <a href="#tech">Technical Deep Dive</a>
+            <a href="#eval">Critical Evaluation</a>
+            <a href="#int">Integration</a>
+            <a href="#reflection">Reflection</a>
+            <a href="#citations">Citations</a>
+            
+        </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <h1>DeepFleet: Physical AI at Scale</h1>
+            <p class="subtitle">Transforming Global Logistics through Multi-Agent Foundation Models</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="overview">
+            <h2>4.1 & 4.2 | Introduction & Role</h2>
+            <div class="card">
+                <h3>Introduction</h3>
+                <p>The innovation, Deepfleet, orchestrates over 1,000,000 autonomous robots for Amazon, 
+                    moving logistics from "scripted" paths to proactive intelligence. They assist with ensuring that 
+                    200 million items are delivered to customers each day, optimizing the supply chain and reducing 
+                    human labor in warehouses.</p>
+                    <h3>My Role</h3>
+                    <p>I was the main researcher and helped with the presentation. I was responsible for finding the information,
+                        helping to create the slides, and also, helped with the actual presentation. I think that, initially,
+                        I was viewing Deepfleet as just an upgrade to pathfinding. However, I think this was the wrong mindset
+                        to approach this with, as there is a lot more going on with it. Rather than it just sticking AI in a robot and calling
+                        it a day, there is more happening under the hood that I think I could've done better with explaining.</p>
+                </div>
+            </section>
+
+        <section id="tech">
+            <h2>4.3 | Technical Deep Dive</h2>
+            <div class="card">
+                <p>DeepFleet represents a paradigm shift from reactive, rule-based automation to Physical AI that perceives, plans, 
+                    and performs actions in real-time. The system's "intelligence" is built on three core technical pillars:</p>
+
+                    <h3>1. The Foundation Model Suite</h3>
+                    <p>DeepFleet is not a single model, but a suite of four distinct architectures designed for 
+                        large-scale multi-agent coordination. Two of the primary models include:</p>
+                        <ul>
+                            <li><strong>Robot-Centric (RC) Model:</strong> Operates as an autoregressive decision transformer that 
+                                predicts the "next best movement" for an individual robot by analyzing its immediate neighborhood.</li>
+                            <li><strong>Robot-Floor (RF) Model:</strong>Focuses on spatial coordination, mapping how robots interact with the physical 
+                                layout of the fulfillment center floor to optimize global path planning.</li>
+                        </ul>
+
+                    <h3>2. Multi-Agent Reinforcement Learning (MARL)</h3>
+                    <p>To manage over 1,000,000 robots simultaneously, DeepFleet utilizes MARL to solve complex, 
+                        multi-dimensional coordination problems.</p>
+                        <ul>
+                            <li><strong>Predictive Routing:</strong> Instead of stopping when an obstacle appears, the system predicts the interactions of the nearest 30 robots to route 
+                                them around potential congestion before it even occurs.</li>
+                            <li><strong>Collision Avoidance:</strong>The MARL processing layer ensures that high-density swarms can navigate tight grids without the "stop-and-wait" 
+                                bottlenecks found in legacy scripted systems.</li>
+                        </ul>
+
+                    <h3>3. Data Pipeline and Infrastructure</h3>
+                    <p>The technical infrastructure of the system is sustained by Amazon's massive cloud footprint:</p>
+                        <ul>
+                            <li><strong>Self-Supervised Learning:</strong> The models are trained on billions of hours of real-world navigation data, allowing the AI to learn from 
+                                robot positions and goals without requiring manually labeled datasets.</li>
+                            <li><strong>Deployment:</strong>DeepFleet is built and deployed using Amazon SageMaker and AWS, providing the scalable compute 
+                                necessary to orchestrate a unified model across 300+ global facilities.</li>
+                        </ul>
+                    <div class="table-container">
+                        <table>
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Legacy Systems</th>
+                                <th>DeepFleet (Physical AI)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Control Logic</strong></td>
+                                <td>Reactive "Rule-Based" Scripts</td>
+                                <td>Proactive Adaptive Intelligence</td>
+                            </tr>
+                            <tr>
+                             <td><strong>Architecture</strong></td>
+                                <td>Centralized Bottlenecks</td>
+                                <td>Unified Foundation Models</td>
+                            </tr>
+                                <tr>
+                                    <td><strong>Congestion</strong></td>
+                                    <td>"Stop & Wait" Inefficiency</td>
+                                    <td>Predictive Rerouting</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                <p class="mt-2">By utilizing <strong>Decision Transformers</strong>, the system predicts the 'next best movement' for each agent based on a million-robot fleet interactions.</p>
+            </div>
+        </section>
+
+       <section id="eval">
+            <h2>4.4 | Critical Evaluation of the Innovation</h2>
+            <div class="card">
+                <h3>Technical Analysis: Reliability and Edge Cases</h3>
+                <p>While DeepFleet is a breakthrough, it faces a significant <strong>"Sim-to-Real Gap."</strong> AI models trained in 
+                    "clean" virtual simulations often struggle when they encounter "messy" real-world environments. 
+                    Currently, approximately 2% of operational scenarios still require manual human intervention. 
+                    Additionally, the hardware has specific physical constraints: the robots struggle to handle liquids, 
+                    transparent objects like glass or plastic, and unpredictable fragile items. Finally, the compute costs—both financial and 
+                    environmental—to retrain foundation models at this scale are immense.</p>
+
+                <h3>Organizational Analysis: The Retrofitting Challenge</h3>
+                <p>The primary organizational hurdle is the <strong>modernization of legacy infrastructure</strong>. Amazon must retrofit older 
+                    fulfillment centers to meet DeepFleet standards to avoid a "two-tier" supply chain. 
+                    While the system projects a 10% reduction in operational costs, it requires a massive shift in workforce strategy, 
+                    moving employees from manual labor into high-skill roles like "Robot Supervisor" or mechatronics maintenance.</p>
+
+                <h3>Ethical & Societal Analysis: Safety and Displacement</h3>
+                <p>Societally, DeepFleet is a major win for <strong>workplace safety</strong>; by handling repetitive physical tasks and 
+                    heavy lifting, it significantly reduces the risk of employee injury. However, from an ethical standpoint, the shift toward 
+                    "Physical AI" raises questions about long-term job displacement. While it creates new career paths in robotics, the enterprise 
+                    has a responsibility to ensure that the transition for manual laborers is handled through robust re-certification programs 
+                    rather than simple redundancy.</p>
+            </div>
+        </section>
+        <section id="int">
+            <h2>4.5 | Integration with Computer Science Knowledge</h2>
+            <div class="grid">
+                <div class="tech-card">
+                    <h3>1. Distributed Systems & Scalability</h3>
+                    <p>Managing a global fleet of 1,000,000+ autonomous robots across 300+ facilities presents a massive "high-dimensionality" 
+                        bottleneck for traditional systems. DeepFleet integrates <strong>Distributed Systems</strong> 
+                        principles by replacing rigid, centralized "if-then" traffic rules with a unified foundation model architecture. 
+                        This allows for proactive, decentralized decision-making at the edge, effectively overcoming the "Scalability Wall" that 
+                        limits legacy scripted logic.</p>
+                </div>
+        
+                <div class="tech-card">
+                    <h3>2. Artificial Intelligence: Generative Logic</h3>
+                    <p>DeepFleet shifts the paradigm of <strong>Artificial Intelligence</strong> from digital-only interfaces 
+                        (like LLMs) to "Physical AI". It utilizes <strong>Autoregressive Decision Transformers</strong>—the same architecture 
+                        underlying models like GPT-4—to predict and generate the "next best movement" for robots based on their immediate spatial 
+                        neighborhoods. By utilizing Multi-Agent Reinforcement Learning (MARL), the system treats physical navigation 
+                        as a sequence prediction problem.</p>
+                </div>
+
+                <div class="tech-card">
+                    <h3>3. Cloud Infrastructure & Data Pipelines</h3>
+                    <p>The system leverages <strong>Cloud Computing</strong> at an enterprise scale to handle billions of hours of navigation data.
+                        DeepFleet is built and deployed using <strong>Amazon SageMaker and AWS</strong>, which provide the scalable compute required 
+                        for self-supervised learning. This infrastructure allows the model to continuously learn from real-world fleet interactions 
+                        (positions, goals, and obstacles) without requiring the manual labeling of datasets.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="reflection">
+            <h2>4.6 | Personal Reflection</h2>
+            <blockquote class="reflection-quote">
+            "DeepFleet represents a fundamental shift in my perspective of IT: moving from managing digital data to orchestrating physical execution." 
+             </blockquote>
+             <div class="card">
+                <h3>What did you learn individually from this innovation?</h3>
+                <p>Before researching DeepFleet, I viewed AI primarily as a digital phenomenon—something that lived in the cloud or on our devices. 
+                    However, DeepFleet has shown me that AI can also be a physical force, orchestrating real-world actions at an unprecedented scale. 
+                    This has broadened my understanding of what "Artificial Intelligence" can be and how it can impact industries beyond just software.</p>
+                <h3>How did your understanding change after the group presentation?</h3>
+                <p>After the presentation, my understanding of the practical applications of AI in real-world scenarios was significantly enhanced. 
+                    I realized that the technical challenges of deploying AI at scale are just as important as the theoretical advancements. 
+                    The discussion about the "Sim-to-Real Gap" and the organizational challenges of retrofitting legacy systems made me appreciate the 
+                    complexity of implementing such innovations in a real business context.
+                </p>
+                <h3>What new perspective or vision do you now have after revisiting the topic?</h3>
+                <p>Revisiting the topic of DeepFleet has given me a more holistic view of AI's potential. I now see it as a transformative force that can 
+                    bridge the gap between digital and physical worlds, enabling new possibilities for automation and efficiency across various industries.
+                    I also have a much deeper understanding of how it functions and the challenges involved in its deployment.</p>
+                <h3>If you were to redo the project, what would you do differently?</h3>
+                <p>If I were to redo the project, I would focus more on the practical aspects of implementing DeepFleet in a real-world setting, 
+                    including the technical challenges and organizational considerations. I would also seek out more diverse perspectives and case studies 
+                    to provide a more comprehensive analysis of the innovation's impact. I would also do more to make it more accessible to a wider 
+                    audience.</p>
+                <h3>What did your team miss or underexplore?</h3>
+                <p>Our team may have missed exploring the long-term societal implications of widespread AI adoption in logistics and supply 
+                    chain management. We also might have underexplored the ethical considerations and potential biases in AI-driven decision-making 
+                    processes. I also think we underexplored the future potential of AI in creating more autonomous and intelligent systems.</p>
+                <h3>What potential opportunities exist beyond what your team identified?</h3>
+                <p>There are several potential opportunities that our team may have overlooked. For instance, 
+                    the integration of AI with  technologies like IoT could create new avenues for innovation in logistics and 
+                    supply chain management. Additionally, the development of more sophisticated AI models that can adapt to dynamic environments 
+                    could further enhance the capabilities of autonomous systems. Finally, this could open the pathway to not just logistics,
+                    robots working in sectors doing most of the labor while humanity focuses on higher-value activities.</p>
+                <h3>How close is this innovation to real-world implementation?</h3>
+                <p>This innovation is quite close to real-world implementation, as Amazon is already deploying AI-driven solutions in their 
+                    logistics and supply chain operations. However, there are still challenges to overcome, such as ensuring the reliability and 
+                    safety of autonomous systems in complex environments.</p>
+                <h3>What are the main barriers (technical, ethical, organizational, or societal)?</h3>
+                <p>The main barriers to the widespread adoption of this innovation include technical challenges related to the reliability and safety 
+                    of autonomous systems, ethical concerns about the impact of AI on employment and society, organizational resistance to change, and 
+                    societal acceptance of increased automation in logistics and supply chain management. We need to make sure implementing this
+                    won't lead to economic collapse with everyone losing their jobs and no universal income to support them.</p>
+                <h3>How could this innovation be improved or extended in future work?</h3>
+                <p>Future work could focus on addressing the identified barriers and exploring new applications for the innovation. This might include 
+                    developing more robust AI models, creating better frameworks for ethical AI deployment, and fostering collaboration between 
+                    different stakeholders to ensure a smooth transition to more autonomous systems.</p>
+                <h3>What is one meaningful “next step” or future direction?</h3>
+                <p>One meaningful next step is to conduct comprehensive impact assessments to understand the socioeconomic implications of widespread 
+                    AI adoption in logistics and supply chain management.</p>
+            </div>
+        </section>
+
+        <section id="citations">
+            <h2>4.7 | Citations & AI Disclosure</h2>
+            <div class="card">
+                <ul class="citation-list">
+                    <li>Amazon Staff. (2025, July 1). <em>The amazing facts and figures behind Amazon's 1 million robots.</em> About Amazon.</li>
+                    <li>Bishop, T. (2025, July 1). <em>Amazon tops 1 million robots: Here's what they do.</em> GeekWire.</li>
+                    <li>Durham, J. (2025, August 11). <em>Amazon builds first foundation model for multirobot coordination.</em> Amazon Science.</li>
+                    <li>Qi, C., et al. (2025, August 12). <em>DeepFleet: Multi-Agent Foundation Models for Mobile Robots.</em> arXiv. </li>
+                    <li>Amazon Web Services. (2026). <em>Amazon SageMaker AI Documentation: Training and deploying foundation models.</em> AWS Documentation.</li>
+                    <li>Amazon Web Services. (2026). <em>AWS Graviton4: Strategic performance optimization for data-intensive workloads.</em> AWS Technical Whitepapers.</li>
+                    <li>Amazon Web Services. (2026). <em>Fully Managed Container Solution: Amazon Elastic Container Service (ECS) for agentic workflows.</em> AWS Documentation.</li>
+                    <li>Anonymous Authors. (2025). <em>Pretraining decision transformers with reward prediction for in-context multi-task learning.</em> ICLR 2025 Conference Paper.</li>
+                </ul>
+                <hr>
+                <p style="font-size: 0.85rem; color: var(--slate);">
+                    <strong>AI Disclosure:</strong> This portfolio was developed with the assistance of Gemini 3 Flash and Github CoPilot 
+                    to help with technical synthesis, code structuring, and formatting. All content has been verified for accuracy and 
+                    technical correctness by the author.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Michael Torres | UCF IT Senior | COP 4910 | © 2026</p>
+    </footer>
+</body>
+</html>
